@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake",
+  "description": "A crisp neon-green-on-black browser Snake game with keyboard and mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
